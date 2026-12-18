@@ -1,6 +1,6 @@
 // Learning Git configuration
 const config = {
-  projectName: 'Git Version change ',
+  projectName: 'Git  but again Version change ',
   purpose: 'Practice version control with Git',
 };
 
